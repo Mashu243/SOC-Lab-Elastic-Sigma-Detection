@@ -1,0 +1,9 @@
+# Środowisko Python i pliki tymczasowe
+__pycache__/
+*.py[cod]
+sigma-env/
+.venv/
+
+# Lokalne pliki z poświadczeniami
+.env
+*.secret
